@@ -1,0 +1,14 @@
+:root {
+  --primary: 250 66% 61%;
+}
+.btn {
+  all: unset;
+  font-size: 24px;
+  margin-top: 10px;
+  background: hsl(0, 0%, 0%);
+  color: white;
+  text-transform: uppercase;
+  position: relative;
+  border-radius: 50%;
+  cursor: pointer;
+}

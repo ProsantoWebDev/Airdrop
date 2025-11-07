@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-btn-500: #2c71f6;
+  --color-rbg-100: #004084;
+  --color-rbg-200: #0167ad;
+  --leading-blur-100: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0),
+    rgba(0, 0, 0, 1) 20%,
+    rgba(0, 0, 0, 1) 80%,
+    rgba(0, 0, 0, 0)
+  );
+}
+
+/* Style the entire scrollbar */
+::-webkit-scrollbar {
+  width: 5px; /* Width for vertical scrollbar */
+  height: 5px; /* Height for horizontal scrollbar */
+}
+/* Style the scrollbar track (the background of the scrollbar) */
+::-webkit-scrollbar-track {
+  background: white;
+  border-radius: 5px;
+}
+
+/* Style the scrollbar thumb (the draggable part) */
+::-webkit-scrollbar-thumb {
+  background: #0036da;
+  border-radius: 5px;
+}
+
+/* Style the scrollbar thumb on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: white;
+}
+
+/* Style the scrollbar corner (where horizontal and vertical scrollbars meet) */
+::-webkit-scrollbar-corner {
+  background: white;
+}

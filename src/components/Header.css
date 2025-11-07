@@ -1,0 +1,35 @@
+/* Smooth transitions for mobile menu */
+.transition-transform {
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 300ms;
+}
+
+/* Ensure proper z-index stacking */
+.fixed {
+  position: fixed;
+}
+
+.relative {
+  position: relative;
+}
+
+/* Hide scrollbar when mobile menu is open */
+body.mobile-menu-open {
+  overflow: hidden;
+}
+
+/* Responsive improvements */
+@media (max-width: 1024px) {
+  nav {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+@media (max-width: 640px) {
+  nav {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+}
